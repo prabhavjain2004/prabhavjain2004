@@ -1,46 +1,87 @@
-# 💫 About Me:
-Hi, I'm **Prabhav Jain**, a B.Tech CSE student at Jain University, Bangalore.  
-I focus on building automation-driven systems, backend workflows, and NFC-based access & payment solutions.  
-I enjoy creating real-world platforms that remove manual effort and scale efficiently.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prabhavjain2004) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhavjain2004) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aadimate2004@gmail.com) 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/prabhavjain2004)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0.svg?style=flat&logo=python&logoColor=ffdd54) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E.svg?style=flat&logo=supabase&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=flat&logo=docker&logoColor=white)
+# Prabhav Jain
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=prabhavjain2004&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=prabhavjain2004&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhavjain2004&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**Agentic AI Engineer** · Bengaluru, IN
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=prabhavjain2004&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+I build autonomous systems that survive production.
+Multi-agent workflows, RAG pipelines, and the observability layer that keeps them honest.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white)](https://prabhavjain2004.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhavjain2004)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aadimate2004@gmail.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=prabhavjain2004&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+
 
 ---
-[![](https://visitcount.itsvg.in/api?id=prabhavjain2004&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Created via GPRM Template · Modified for automation & systems engineering profile -->
+## About
+
+I'm a final-year CSE (AI & ML) student who got deep into agentic systems — not the tutorial kind,
+the kind that handle 8,000+ concurrent users, stream real-time output, and recover gracefully when
+something breaks in prod.
+
+My stack centers on **LangGraph**, **FastAPI**, and **pgvector**, with a hard focus on
+observability and reliability. If an agent can fail silently, I want to know about it before the user does.
+
+Currently contributing to open source in the agentic AI / LLM tooling space.
+
+---
+
+## What I work with
+
+**AI & Agents**
+`LangGraph` `LangChain` `OpenAI API` `Gemini` `RAG Pipelines` `Tool Calling`
+`ReAct` `FSM` `Human-in-the-Loop` `Mem0` `LangGraph Checkpointers`
+
+**Observability & Reliability**
+`Langfuse` `LangSmith` `LLM-as-Judge` `Guardrails` `Retry Logic` `Timeout Handling`
+
+**Databases & Vector Stores**
+`PostgreSQL` `pgvector` `ChromaDB` `Pinecone` `Redis` `Supabase`
+
+**Backend & Infra**
+`FastAPI` `NestJS` `Node.js` `Python` `Docker` `GCP` `BullMQ`
+
+**Frontend**
+`React` `Next.js` `Tailwind CSS` `Flutter`
+
+---
+
+## Projects
+
+| | What it does |
+|---|---|
+| **[Autonomous Research Agent](https://github.com/prabhavjain2004)** | Supervisor + specialized workers over a state machine. ReAct loops, dynamic tool calling, dual-confidence scoring to avoid hallucination. |
+| **[AI Interviewer System](https://github.com/prabhavjain2004)** | Stateful interview agent with session memory, real-time voice, response evaluation, and structured gap-analysis reports from resume + JD. |
+| **AI Training & Placement Platform** | 8-agent system — Syllabus Parser, Risk Detection, NL Query Router — built for 8,000+ users. Risk alerts under 5 minutes, full Langfuse observability. |
+| **Land Data Intelligence Platform** | Python automation pipelines and webhook-driven real-time workflows for a land operations platform. |
+
+---
+
+## Stats
+
+
+
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prabhavjain2004&theme=dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhavjain2004&theme=dark&hide_border=true&layout=compact)
+
+
+
+
+---
+
+## Now
+
+- 💼 Agentic AI Engineer (just landed it)
+- 🔨 Contributing to open-source LLM tooling
+- 🎓 B.Tech CSE (AI & ML) · Jain University · graduating May 2027
+
+---
+
+
+
+prabhavjain2004.vercel.app
