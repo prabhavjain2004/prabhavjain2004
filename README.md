@@ -56,10 +56,7 @@ Currently contributing to open source in the agentic AI / LLM tooling space.
 ---
 
 ## Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prabhavjain2004&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhavjain2004&theme=dark&hide_border=true&layout=compact&cache_seconds=1800)
+## Stats
 
 ![Streak](https://streak-stats.demolab.com?user=prabhavjain2004&theme=dark&hide_border=true)
 ---
