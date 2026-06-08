@@ -53,8 +53,8 @@ Currently contributing to open source in the agentic AI / LLM tooling space.
 
 | | What it does |
 |---|---|
-| **[Autonomous Research Agent](https://github.com/prabhavjain2004)** | Supervisor + specialized workers over a state machine. ReAct loops, dynamic tool calling, dual-confidence scoring to avoid hallucination. |
-| **[AI Interviewer System](https://github.com/prabhavjain2004)** | Stateful interview agent with session memory, real-time voice, response evaluation, and structured gap-analysis reports from resume + JD. |
+| **[Autonomous Research Agent](https://github.com/prabhavjain2004)** | Supervisor + specialized workers over a state machine. ReAct loops, dynamic tool calling, dual-confidence scoring to avoid h[...]
+| **[AI Interviewer System](https://github.com/prabhavjain2004)** | Stateful interview agent with session memory, real-time voice, response evaluation, and structured gap-analysis reports from res[...]
 | **AI Training & Placement Platform** | 8-agent system — Syllabus Parser, Risk Detection, NL Query Router — built for 8,000+ users. Risk alerts under 5 minutes, full Langfuse observability. |
 | **Land Data Intelligence Platform** | Python automation pipelines and webhook-driven real-time workflows for a land operations platform. |
 
@@ -62,13 +62,9 @@ Currently contributing to open source in the agentic AI / LLM tooling space.
 
 ## Stats
 
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prabhavjain2004&theme=dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true)](https://github.com/prabhavjain2004)
 
-
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prabhavjain2004&theme=dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhavjain2004&theme=dark&hide_border=true&layout=compact)
-
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhavjain2004&theme=dark&hide_border=true&layout=compact)](https://github.com/prabhavjain2004)
 
 ---
 
