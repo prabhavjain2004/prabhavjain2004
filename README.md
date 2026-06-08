@@ -1,5 +1,3 @@
-
-
 # Prabhav Jain
 
 **Agentic AI Engineer** · Bengaluru, IN
@@ -10,9 +8,6 @@ Multi-agent workflows, RAG pipelines, and the observability layer that keeps the
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white)](https://prabhavjain2004.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prabhavjain2004)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aadimate2004@gmail.com)
-
-
-
 
 ---
 
@@ -53,8 +48,8 @@ Currently contributing to open source in the agentic AI / LLM tooling space.
 
 | | What it does |
 |---|---|
-| **[Autonomous Research Agent](https://github.com/prabhavjain2004)** | Supervisor + specialized workers over a state machine. ReAct loops, dynamic tool calling, dual-confidence scoring to avoid h[...]
-| **[AI Interviewer System](https://github.com/prabhavjain2004)** | Stateful interview agent with session memory, real-time voice, response evaluation, and structured gap-analysis reports from res[...]
+| **[Autonomous Research Agent](https://github.com/prabhavjain2004)** | Supervisor + specialized workers over a state machine. ReAct loops, dynamic tool calling, dual-confidence scoring to avoid h[...] |
+| **[AI Interviewer System](https://github.com/prabhavjain2004)** | Stateful interview agent with session memory, real-time voice, response evaluation, and structured gap-analysis reports from res[...] |
 | **AI Training & Placement Platform** | 8-agent system — Syllabus Parser, Risk Detection, NL Query Router — built for 8,000+ users. Risk alerts under 5 minutes, full Langfuse observability. |
 | **Land Data Intelligence Platform** | Python automation pipelines and webhook-driven real-time workflows for a land operations platform. |
 
