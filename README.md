@@ -70,8 +70,6 @@ Currently contributing to open source in the agentic AI / LLM tooling space.
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhavjain2004&theme=dark&hide_border=true&layout=compact)
 
 
-
-
 ---
 
 ## Now
